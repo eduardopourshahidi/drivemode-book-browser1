@@ -46,3 +46,11 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 }
+
+sqldelight {
+    databases {
+        create("AppDatabase") {
+            packageName.set("database")
+        }
+    }
+}
