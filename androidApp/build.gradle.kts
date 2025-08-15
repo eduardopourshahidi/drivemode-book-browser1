@@ -1,7 +1,10 @@
 plugins {
-    alias(libs.plugins.androidApplication)
-    alias(libs.plugins.kotlinAndroid)
-    alias(libs.plugins.kotlinCompose)
+    alias(libs.plugins.kotlinMultiplatform)
+    alias(libs.plugins.androidLibrary)
+    alias(libs.plugins.kotlinSerialization)
+    id("app.cash.sqldelight") version "2.0.1"
+    id("io.mockative") version "3.0.1"
+    id("com.google.devtools.ksp") version "1.9.0-1.0.13"
 }
 
 android {
